@@ -2,7 +2,7 @@
 name = "rlic"
 version = "0.5.6" # keep in sync with pyproject.toml
 edition = "2021"
-rust-version = "1.85" # 2025-02-20
+rust-version = "1.86" # 2025-04-03
 
 [lib]
 name = "_core"
